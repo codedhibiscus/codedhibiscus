@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**codedhibiscus/codedhibiscus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## The Legend of Zelda Recreation (Class Project)
 
-Here are some ideas to get you started:
+A 2D action-adventure game recreation built in C# using object-oriented design patterns. Source code is kept private per university academic integrity policies, with a full gameplay walkthrough below.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Tech Stack:** C#, MonoGame, Git
+- **My Contributions:**
+  - **Game State Management:** Architected a state machine supporting 8 distinct game states (StartMenu, Gameplay, Pause, Inventory, Transitioning, GameOver, GameWon, and a secret combo state) and their transition logic.
+  - **HUD System:** Built a modular HUD using the **Composite Pattern** (HUDManager coordinating IUIElement components like health, counters, and the dungeon minimap) with lambda expressions for low-latency data binding decoupled from inventory logic.
+  - **Collision Handlers & Hitboxes:** Implemented dedicated object-pair collision handlers with entity state guard clauses for high cohesion and low coupling, along with dynamic, compound bounding boxes (ICollidable using IEnumerable<Rectangle>) to separate hitboxes such as Link's body and shield.
+  - **Special Moves & Input Combos:** Engineered input sequence detection and custom ability mechanics, including:
+    - **Konami Code:** Grants 99 bombs, rupees, and keys upon entering the classic cheat sequence.
+    - **Kamehameha Beam:** Implemented a Dragon Ball Z-inspired energy beam attack with custom projectile and collision behavior.
+    - **Fight Fighters Secret Combo:** Created a multi-input combo sequence referencing Gravity Falls ("Fight Fighters"), triggering a custom state transition modeled after Rumble McSkirmish's extended combo attack.
+
+https://github.com/user-attachments/assets/a6be77b9-d004-4e87-ab04-8598e1f11e4e
+
