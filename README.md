@@ -4,7 +4,8 @@
 
 ## Campus Chaos (Personal Project)
 <details>
-  In progress...
+  
+  ***In progress...***
 
   A multiplayer college-themed party game inspired by Mario Party and Epic Minigames, featuring fast-paced competitive minigames, matchmaking, and player rankings.
 
